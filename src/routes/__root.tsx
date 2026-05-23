@@ -61,9 +61,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Nova AI is a premium AI chat assistant for ideas, code, learning, and life — fast, accurate, beautifully designed." },
       { name: "author", content: "Nova AI" },
       { property: "og:title", content: "Nova AI — Intelligence, refined." },
-      { property: "og:description", content: "A premium AI chat assistant for ideas, code, learning, and life." },
+      { property: "og:description", content: "Nova AI is a premium AI chat assistant for ideas, code, learning, and life — fast, accurate, beautifully designed." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Nova AI — Intelligence, refined." },
+      { name: "twitter:description", content: "Nova AI is a premium AI chat assistant for ideas, code, learning, and life — fast, accurate, beautifully designed." },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
